@@ -12,39 +12,32 @@
 
 ### 👨‍💻 关于我 (About Me)
 
-<table>
-  <tr>
-    <td valign="center">
-      <br>
-      👋 <b>Hi, I'm ChongWen.</b>
-      <br><br>
-      一名兼具 <b>产品设计思维</b> 的 <b>全栈 AI 应用开发者</b>，专注于 <b>AI Agent</b> 与 <b>现代 Web 应用</b>，致力于将最前沿的 <b>AI 技术</b>落地到实际生产场景中。
-      <br><br>
-      🏥 <b>当前方向：</b>正在研发<b>医疗 AI 应用</b>，重点关注<b>真实场景落地</b>、<b>可用性</b>与<b>持续迭代</b>。
-      <br><br>
+👋 **Hi, I'm ChongWen.**
 
-    </td>
-  </tr>
-</table>
+一名兼具 **产品设计思维** 的 **全栈 AI 应用开发者**，专注于 **AI Agent 工程化** 与 **现代 Web 应用**，致力于把前沿 AI 能力落地到真实生产场景。
+
+🏥 **当前方向：** 正在研发 **医疗 AI 应用**，同时持续打磨开源 AI 编程与 Agent 生态工具，关注真实场景落地、可用性与持续迭代。
 
 ---
 
-## 🛠️ 技术栈 (Tech Stack)
+### 🛠️ 技术栈 (Tech Stack)
 
-*   **☕ 后端开发 (Backend):** Java 生态 ｜ Python 生态  | Node.js
-*   **💻 前端开发 (Frontend):** `React`｜  `Vue` ｜ `TypeScript` | `Tailwind CSS`
-*   **🤖 人工智能 (AI):** 模型推理 ｜ 轻量级模型微调与训练
-*   **🚀 算力生态 (Ecosystem):** 英伟达 (`NVIDIA`) 训练推理生态 ｜ 华为昇腾 (`Ascend`) 国产化全栈适配
-*   🔮 **前沿探索 (Tech Exploration):** 精通 `AI 编程` 与 `Vibe Coding` 范式，对新技术保持极高的敏锐度与极致追求
+- **☕ 后端开发 (Backend):** `Java` · `Python` · `Node.js` · `Rust`
+- **💻 前端开发 (Frontend):** `React` · `Vue` · `TypeScript` · `Tailwind CSS`
+- **🤖 人工智能 (AI):** `AI Agent` · 模型推理 · 轻量级模型微调与训练
+- **🚀 算力生态 (Compute):** 英伟达 (`NVIDIA`) 训练推理生态 · 华为昇腾 (`Ascend`) 国产化全栈适配
+- **🔮 工程范式 (Workflow):** 深入实践 `AI Coding` 与多 Agent 协作开发工作流
 
 ---
 
-#### 🏗️ 正在构建的项目
+### 🏗️ 正在构建的项目 (Projects)
 
-| 领域              | 核心项目                                                                                   | 愿景                                     |
-| :---------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------- |
-| **AI 编程生态**   | [`codex-host`](https://github.com/BytePioneer-AI/codex-host)                               | 面向 AI 编程场景的 Codex 宿主项目        |
-| **OpenClaw 生态** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china)                       | 面向中国 IM 平台的 OpenClaw 扩展插件集合 |
+| 领域 | 核心项目 | 简介 |
+| :--- | :--- | :--- |
+| **AI 编程工作台** | [`codex-host`](https://github.com/BytePioneer-AI/codex-host) · [chost.dev](https://chost.dev) | 跨桌面、Web 与移动端统一调度 18+ 编程 Agent 的工作台 |
+| **OpenClaw 生态** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china) | 面向中国 IM 平台（飞书、钉钉、QQ、企业微信、微信）的 OpenClaw 插件集合 |
+| **OpenClaw 生态** | [`clawmate`](https://github.com/BytePioneer-AI/clawmate) | 为 OpenClaw 添加一个有温度的角色伴侣 |
+| **多后端 AI 网关** | [`weixin-agent-gateway`](https://github.com/BytePioneer-AI/weixin-agent-gateway) | 面向微信入口的多后端 AI 网关，统一接入 OpenClaw、Codex、Claude Code 等 |
 
 ---
 

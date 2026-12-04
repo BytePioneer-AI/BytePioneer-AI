@@ -12,38 +12,32 @@
 
 ### 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td valign="center">
-      <br>
-      👋 <b>Hi, I'm ChongWen.</b>
-      <br><br>
-      A <b>full-stack AI application developer</b> with a <b>product design mindset</b>, focused on <b>AI agents</b> and <b>modern web applications</b>. I work to bring the latest <b>AI technologies</b> into real-world production scenarios.
-      <br><br>
-      🏥 <b>Current focus:</b> Building <b>medical AI applications</b> with an emphasis on <b>real-world impact</b>, <b>usability</b>, and <b>continuous iteration</b>.
-      <br><br>
-    </td>
-  </tr>
-</table>
+👋 **Hi, I'm ChongWen.**
+
+A **full-stack AI application developer** with a **product design mindset**, focused on **AI agent engineering** and **modern web applications**, turning frontier AI capabilities into real-world production tools.
+
+🏥 **Current focus:** Building **medical AI applications** alongside open-source AI coding and agent tools, with an emphasis on real-world impact, usability, and continuous iteration.
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-*   **☕ Backend:** Java ecosystem ｜ Python ecosystem ｜ Node.js
-*   **💻 Frontend:** `React` ｜ `Vue` ｜ `TypeScript` ｜ `Tailwind CSS`
-*   **🤖 Artificial Intelligence:** Model inference ｜ Lightweight model fine-tuning and training
-*   **🚀 Compute Ecosystem:** NVIDIA training and inference ecosystem ｜ Full-stack adaptation for Huawei Ascend
-*   🔮 **Tech Exploration:** Experienced with `AI programming` and the `Vibe Coding` paradigm, with a strong focus on emerging technologies
+- **☕ Backend:** `Java` · `Python` · `Node.js` · `Rust`
+- **💻 Frontend:** `React` · `Vue` · `TypeScript` · `Tailwind CSS`
+- **🤖 AI:** `AI Agent` · Model inference · Lightweight model fine-tuning & training
+- **🚀 Compute:** `NVIDIA` training & inference · Huawei `Ascend` full-stack adaptation
+- **🔮 Workflow:** Practicing `AI Coding` and multi-agent collaborative development workflows
 
 ---
 
-#### 🏗️ Projects Under Construction
+### 🏗️ Projects
 
-| Domain                 | Core Project                                                                                  | Vision                                      |
-| :--------------------- | :-------------------------------------------------------------------------------------------- | :------------------------------------------ |
-| **AI Programming**     | [`codex-host`](https://github.com/BytePioneer-AI/codex-host)                                  | A Codex host for AI-assisted programming   |
-| **OpenClaw Ecosystem** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china)                          | OpenClaw extensions for Chinese IM platforms |
+| Domain | Project | Description |
+| :--- | :--- | :--- |
+| **AI Coding Workspace** | [`codex-host`](https://github.com/BytePioneer-AI/codex-host) · [chost.dev](https://chost.dev) | Run 18+ coding agents in one workspace across desktop, web, and mobile |
+| **OpenClaw Ecosystem** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china) | OpenClaw plugin suite for Chinese IM platforms (Feishu, DingTalk, QQ, WeCom, WeChat) |
+| **OpenClaw Ecosystem** | [`clawmate`](https://github.com/BytePioneer-AI/clawmate) | Add a companion persona to OpenClaw |
+| **Multi-Backend Gateway** | [`weixin-agent-gateway`](https://github.com/BytePioneer-AI/weixin-agent-gateway) | Multi-backend AI gateway for WeChat supporting OpenClaw, Codex, Claude Code, and more |
 
 ---
 
