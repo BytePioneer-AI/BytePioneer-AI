@@ -37,6 +37,6 @@ A **full-stack AI application developer** with a **product design mindset**, foc
 
 <div align="center">
   <i>Let's build something amazing together.</i>
-  <br>
-  <sub><a href="./assets/wechat/README.md">💬 Open to new possibilities</a></sub>
+  <br><br>
+  <a href="./assets/wechat/README.md"><img src="https://img.shields.io/badge/Open_to-new_possibilities-f0f2f5?style=flat&labelColor=e4e7eb&logo=wechat&logoColor=57606a" alt="Open to new possibilities" /></a>
 </div>
