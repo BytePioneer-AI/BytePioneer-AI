@@ -14,7 +14,9 @@
 
 👋 **Hi, I'm Momo.**
 
-Focused on **AI Agents** and **developer tools** — turning complex tech into products that feel great to use.
+A **full-stack AI application developer** with a **product design mindset**, focused on **AI agent engineering** and **modern web applications**, turning frontier AI capabilities into real-world production tools.
+
+🏥 **Current focus:** Building **medical AI applications** alongside open-source AI coding and agent tools, with an emphasis on real-world impact, usability, and continuous iteration.
 
 ---
 
