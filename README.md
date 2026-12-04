@@ -36,8 +36,6 @@
 | :--- | :--- | :--- |
 | **AI 编程工作台** | [`codex-host`](https://github.com/BytePioneer-AI/codex-host) · [chost.dev](https://chost.dev) | 跨桌面、Web 与移动端统一调度 18+ 编程 Agent 的工作台 |
 | **OpenClaw 生态** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china) | 面向中国 IM 平台（飞书、钉钉、QQ、企业微信、微信）的 OpenClaw 插件集合 |
-| **OpenClaw 生态** | [`clawmate`](https://github.com/BytePioneer-AI/clawmate) | 为 OpenClaw 添加一个有温度的角色伴侣 |
-| **多后端 AI 网关** | [`weixin-agent-gateway`](https://github.com/BytePioneer-AI/weixin-agent-gateway) | 面向微信入口的多后端 AI 网关，统一接入 OpenClaw、Codex、Claude Code 等 |
 
 ---
 

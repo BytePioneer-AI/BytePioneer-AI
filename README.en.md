@@ -36,8 +36,6 @@ A **full-stack AI application developer** with a **product design mindset**, foc
 | :--- | :--- | :--- |
 | **AI Coding Workspace** | [`codex-host`](https://github.com/BytePioneer-AI/codex-host) · [chost.dev](https://chost.dev) | Run 18+ coding agents in one workspace across desktop, web, and mobile |
 | **OpenClaw Ecosystem** | [`openclaw-china`](https://github.com/BytePioneer-AI/openclaw-china) | OpenClaw plugin suite for Chinese IM platforms (Feishu, DingTalk, QQ, WeCom, WeChat) |
-| **OpenClaw Ecosystem** | [`clawmate`](https://github.com/BytePioneer-AI/clawmate) | Add a companion persona to OpenClaw |
-| **Multi-Backend Gateway** | [`weixin-agent-gateway`](https://github.com/BytePioneer-AI/weixin-agent-gateway) | Multi-backend AI gateway for WeChat supporting OpenClaw, Codex, Claude Code, and more |
 
 ---
 
