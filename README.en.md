@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/WeChat-%E5%BE%AE%E4%BF%A1-5a9e7c?style=flat" alt="WeChat" /></a>
-  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=8c959f&style=flat" alt="Profile views" />
+  <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/WeChat-gray?style=flat&logo=wechat&logoColor=white" alt="WeChat" /></a>
+  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=gray&style=flat" alt="Profile views" />
   <a href="./README.md">简体中文</a> | English
 </p>
 <div align="center">
