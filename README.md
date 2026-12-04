@@ -38,5 +38,5 @@
 <div align="center">
   <i>Let's build something amazing together.</i>
   <br>
-  <sub><a href="./assets/wechat/README.md">💬 对新的可能保持开放</a></sub>
+  <sub><a href="./assets/wechat/README.md">💬 Open to new possibilities</a></sub>
 </div>
