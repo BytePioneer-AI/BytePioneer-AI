@@ -1,6 +1,8 @@
-<div align="right">
+<p align="right">
+  <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/WeChat-gray?style=flat&logo=wechat&logoColor=white" alt="WeChat" /></a>
+  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=gray&style=flat" alt="Profile views" />
   <a href="./README.md">简体中文</a> | English
-</div>
+</p>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=BytePioneer-AI&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Full-stack%20AI%20application%20developer%20%7C%20Product%20design%20mindset&descAlignY=60&descAlign=50"/>
@@ -52,6 +54,4 @@
 
 <div align="center">
   <i>Let's build something amazing together.</i>
-  <br><br>
-  <a href="./assets/wechat/README.md">💬 WeChat</a> &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=gray&style=flat" alt="Profile views" align="absmiddle" />
 </div>
