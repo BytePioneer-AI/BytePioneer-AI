@@ -1,8 +1,7 @@
-<p align="right">
+<div align="right">
   <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-gray?style=flat&logo=wechat&logoColor=white" alt="微信联系" /></a>
-  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=gray&style=flat" alt="访问量统计" />
   简体中文 | <a href="./README.en.md">English</a>
-</p>
+</div>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=BytePioneer-AI&fontSize=70&animation=fadeIn&fontAlignY=35&desc=%E5%85%A8%E6%A0%88AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E8%80%85%20%7C%20%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1%E6%80%9D%E7%BB%B4&descAlignY=60&descAlign=50" />
   <img src="https://githubcard.com/BytePioneer-AI.svg?d=Qz-Z5vUv" alt="GitHubCard" />
