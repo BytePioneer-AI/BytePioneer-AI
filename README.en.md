@@ -16,6 +16,8 @@
 
 A **full-stack AI application developer** with a **product design mindset**, focused on **AI agent engineering** and **modern web applications**, turning frontier AI capabilities into real-world production tools.
 
+<sub><a href="./assets/wechat/README.md">💬 Open to new possibilities</a></sub>
+
 ---
 
 ### 🛠️ Focus
