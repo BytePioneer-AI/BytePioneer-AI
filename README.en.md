@@ -4,7 +4,7 @@
   <a href="./README.md">简体中文</a> | English
 </p>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=175&section=header&text=BytePioneer-AI&fontSize=54&animation=fadeIn&fontAlignY=34&desc=Full-stack%20AI%20application%20developer%20%7C%20Product%20design%20mindset&descAlignY=57&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=BytePioneer-AI&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Full-stack%20AI%20application%20developer%20%7C%20Product%20design%20mindset&descAlignY=60&descAlign=50" />
   <img src="https://githubcard.com/BytePioneer-AI.svg?d=Qz-Z5vUv" alt="GitHubCard" />
 </div>
 
