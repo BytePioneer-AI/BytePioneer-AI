@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="./assets/wechat/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wechat/link-zh-dark.svg" /><img align="left" src="./assets/wechat/link-zh.svg" alt="微信" height="22" /></picture></a>
+  <a href="./assets/wechat/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wechat/link-zh-dark.svg" /><img align="left" src="./assets/wechat/link-zh.svg" alt="💬 微信" height="24" /></picture></a>
   简体中文 | <a href="./README.en.md">English</a>
 </div>
 <div align="center">
