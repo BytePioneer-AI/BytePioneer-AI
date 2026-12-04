@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/WeChat-gray?style=flat&logo=wechat&logoColor=white" alt="WeChat" /></a>
-  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=gray&style=flat" alt="Profile views" />
+  <a href="./assets/wechat/README.md"><img align="left" src="https://img.shields.io/badge/WeChat-%E5%BE%AE%E4%BF%A1-5a9e7c?style=flat" alt="WeChat" /></a>
+  <img align="left" src="https://komarev.com/ghpvc/?username=BytePioneer-AI&label=Views&color=8c959f&style=flat" alt="Profile views" />
   <a href="./README.md">简体中文</a> | English
 </p>
 <div align="center">
@@ -37,6 +37,6 @@ A **full-stack AI application developer** with a **product design mindset**, foc
 
 <div align="center">
   <i>Let's build something amazing together.</i>
-  <br><br>
-  <a href="./assets/wechat/README.md"><img src="https://img.shields.io/badge/Open_to-new_possibilities-f0f2f5?style=flat&labelColor=e4e7eb&logo=wechat&logoColor=57606a" alt="Open to new possibilities" /></a>
+  <br>
+  <sub><a href="./assets/wechat/README.md">💬 Open to new possibilities</a></sub>
 </div>
