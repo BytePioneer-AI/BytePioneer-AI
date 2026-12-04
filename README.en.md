@@ -16,8 +16,6 @@
 
 A **full-stack AI application developer** with a **product design mindset**, focused on **AI agent engineering** and **modern web applications**, turning frontier AI capabilities into real-world production tools.
 
-🏥 **Current focus:** Building **medical AI applications** alongside open-source AI coding and agent tools, with an emphasis on real-world impact, usability, and continuous iteration.
-
 ---
 
 ### 🛠️ Focus
