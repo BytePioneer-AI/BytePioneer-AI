@@ -20,10 +20,8 @@ A **full-stack AI application developer** with a **product design mindset**, foc
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Focus
 
-- **☕ Backend:** `Java` · `Python` · `Node.js` · `Rust`
-- **💻 Frontend:** `React` · `Vue` · `TypeScript` · `Tailwind CSS`
 - **🤖 AI & Agents:** `Agent Harness` · `Multi-Agent` Orchestration · `MCP` / `Skills` · Model Inference & Fine-tuning
 - **🚀 Compute:** `NVIDIA` training & inference · Huawei `Ascend` full-stack adaptation
 - **🔮 Workflow:** Practicing `AI Coding`, multi-agent collaboration, and plugin-based host architectures

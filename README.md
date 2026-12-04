@@ -20,10 +20,8 @@
 
 ---
 
-### 🛠️ 技术栈 (Tech Stack)
+### 🛠️ 技术聚焦 (Focus)
 
-- **☕ 后端开发 (Backend):** `Java` · `Python` · `Node.js` · `Rust`
-- **💻 前端开发 (Frontend):** `React` · `Vue` · `TypeScript` · `Tailwind CSS`
 - **🤖 Agent 工程 (AI & Agents):** `Agent Harness` · `Multi-Agent` 编排 · `MCP` / `Skills` · 模型推理与微调
 - **🚀 算力生态 (Compute):** 英伟达 (`NVIDIA`) 训练推理 · 华为昇腾 (`Ascend`) 全栈适配
 - **🔮 工程范式 (Workflow):** 深入实践 `AI Coding`、多 Agent 协作与插件化宿主架构
