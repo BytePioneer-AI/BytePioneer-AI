@@ -16,8 +16,6 @@
 
 一名兼具 **产品设计思维** 的 **全栈 AI 应用开发者**，专注于 **AI Agent 工程化** 与 **现代 Web 应用**，致力于把前沿 AI 能力落地到真实生产场景。
 
-<sub><a href="./assets/wechat/README.md">💬 对新的可能保持开放</a></sub>
-
 ---
 
 ### 🛠️ 技术聚焦 (Focus)
@@ -39,4 +37,6 @@
 
 <div align="center">
   <i>Let's build something amazing together.</i>
+  <br>
+  <sub><a href="./assets/wechat/README.md">💬 对新的可能保持开放</a></sub>
 </div>
