@@ -1,5 +1,6 @@
 <div align="right">
-  <a href="./assets/wechat/README.md">💬 WeChat</a> &nbsp;·&nbsp; <a href="./README.md">简体中文</a> | English
+  <a href="./assets/wechat/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wechat/link-en-dark.svg" /><img align="left" src="./assets/wechat/link-en.svg" alt="WeChat" height="22" /></picture></a>
+  <a href="./README.md">简体中文</a> | English
 </div>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=BytePioneer-AI&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Full-stack%20AI%20application%20developer%20%7C%20Product%20design%20mindset&descAlignY=60&descAlign=50" />
